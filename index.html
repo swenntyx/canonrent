@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>canonrent — аренда Canon G7X Mark III в Ташкенте</title>
+  <meta
+    name="description"
+    content="Аренда Canon G7X Mark III в Ташкенте от canonrent. Новогодняя акция от 200 000 сум."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="ambientSnowCanvas" class="ambient-snow-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="canonrent — на главную">
+        <img src="assets/logo-nav.png" alt="canonrent" class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация">
+        <a href="#cameras" class="nav-link">Камеры</a>
+        <a href="#pricing" class="nav-link">Тарифы</a>
+        <a href="#booking" class="nav-link">Бронь</a>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#cameras" class="mobile-nav-link">Камеры</a>
+        <a href="#pricing" class="mobile-nav-link">Тарифы</a>
+        <a href="#booking" class="mobile-nav-link">Бронь</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy animate-fade-up">
+          <p class="hero-kicker accent-red">Новогодняя акция · от 200 000 сум</p>
+          <h1 class="hero-title">
+            Canon G7X Mark III<br />
+            <span class="hero-subline">в Ташкенте</span>
+          </h1>
+          <p class="hero-lead">
+            Аренда камеры от <strong>canonrent</strong> — лёгкие кадры, чистый цвет и быстрая выдача.
+          </p>
+          <a href="#booking" class="btn btn-primary">Забронировать</a>
+        </div>
+
+        <div class="hero-visual animate-fade-up delay-1">
+          <div class="camera-stage">
+            <img
+              id="heroCameraImage"
+              src="assets/%D0%B1%D0%B5%D1%80%D1%8E%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0.png"
+              alt="Canon G7X Mark III в бирюзовом чехле"
+              class="camera-stage-img"
+            />
+          </div>
+
+          <div class="color-switch" role="group" aria-label="Цвет корпуса">
+            <button type="button" class="color-dot-btn is-active" data-color="turquoise">
+              <span class="swatch swatch--turquoise" aria-hidden="true"></span>
+              <span>Бирюзовый</span>
+            </button>
+            <button type="button" class="color-dot-btn" data-color="pink">
+              <span class="swatch swatch--pink" aria-hidden="true"></span>
+              <span>Розовый</span>
+            </button>
+            <button type="button" class="color-dot-btn" data-color="soft-pink">
+              <span class="swatch swatch--soft-pink" aria-hidden="true"></span>
+              <span>Нежно-розовый</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cameras -->
+    <section class="section" id="cameras">
+      <div class="container">
+        <div class="section-top-row">
+          <h2 class="section-title">Три расцветки</h2>
+          <p class="promo-inline">
+            В комплекте ко всем камерам — <span class="accent-red">переходник и зарядка</span>
+          </p>
+        </div>
+
+        <div class="cameras-grid">
+          <button type="button" class="camera-item js-pick-color is-active" data-color="turquoise">
+            <div class="camera-item-media">
+              <img
+                src="assets/%D0%B1%D0%B5%D1%80%D1%8E%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0.png"
+                alt="Canon G7X Mark III бирюзовый"
+                loading="lazy"
+              />
+            </div>
+            <span class="camera-item-name">Бирюзовый чехол</span>
+          </button>
+
+          <button type="button" class="camera-item js-pick-color" data-color="pink">
+            <div class="camera-item-media">
+              <img
+                src="assets/%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0.png"
+                alt="Canon G7X Mark III розовый"
+                loading="lazy"
+              />
+            </div>
+            <span class="camera-item-name">Розовый чехол</span>
+          </button>
+
+          <button type="button" class="camera-item js-pick-color" data-color="soft-pink">
+            <div class="camera-item-media">
+              <img
+                src="assets/%D0%BD%D0%B5%D0%B6%D0%BD%D0%BE%20%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D0%B0.png"
+                alt="Canon G7X Mark III нежно-розовый"
+                loading="lazy"
+              />
+            </div>
+            <span class="camera-item-name">Нежно-розовый чехол</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--soft" id="pricing">
+      <div class="container">
+        <div class="section-top-row">
+          <h2 class="section-title">Тарифы</h2>
+        </div>
+
+        <div class="tariff-grid" role="radiogroup" aria-label="Тарифы аренды">
+          <button type="button" class="tariff-card" data-tariff="6 часов — 270 000 сум">
+            <span class="tariff-duration">6 часов</span>
+            <span class="tariff-price">270 000 сум</span>
+            <span class="tariff-state">Выбрать</span>
+          </button>
+
+          <button type="button" class="tariff-card is-selected" data-tariff="12 часов — 300 000 сум">
+            <span class="tariff-duration">12 часов</span>
+            <span class="tariff-price">300 000 сум</span>
+            <span class="tariff-state">Выбрано</span>
+          </button>
+
+          <button type="button" class="tariff-card" data-tariff="24 часа — 400 000 сум">
+            <span class="tariff-duration">24 часа</span>
+            <span class="tariff-price">400 000 сум</span>
+            <span class="tariff-state">Выбрать</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <h2 class="section-title">Бронирование</h2>
+          <p class="booking-about">
+            Локальный сервис аренды камер <strong>canonrent</strong> в Ташкенте (основатель — девушка, 22 года). В комплекте ко всем камерам идут переходник и зарядка.
+          </p>
+
+          <div class="contact-list">
+            <a href="https://t.me/canonrentuz" target="_blank" rel="noopener noreferrer" class="contact-link">
+              Telegram: <span class="accent-red">t.me/canonrentuz</span>
+            </a>
+            <a href="https://instagram.com/canonrent_uz" target="_blank" rel="noopener noreferrer" class="contact-link">
+              Instagram: <span class="accent-red">@canonrent_uz</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <div class="field">
+            <label for="clientName" class="field-label">Ваше имя</label>
+            <input type="text" id="clientName" class="field-input" placeholder="Введите ваше имя" required />
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="clientContact" class="field-label">Телефон или Telegram</label>
+              <input type="text" id="clientContact" class="field-input" placeholder="+998 90 000 00 00" required />
+            </div>
+            <div class="field">
+              <label for="rentalDate" class="field-label">Дата бронирования</label>
+              <input type="date" id="rentalDate" class="field-input" required />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="tariffSelect" class="field-label">Тариф</label>
+              <select id="tariffSelect" class="field-input">
+                <option value="6 часов — 270 000 сум">6 часов — 270 000 сум</option>
+                <option value="12 часов — 300 000 сум" selected>12 часов — 300 000 сум</option>
+                <option value="24 часа — 400 000 сум">24 часа — 400 000 сум</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="colorSelect" class="field-label">Цвет</label>
+              <select id="colorSelect" class="field-input">
+                <option value="Бирюзовый чехол" selected>Бирюзовый чехол</option>
+                <option value="Розовый чехол">Розовый чехол</option>
+                <option value="Нежно-розовый чехол">Нежно-розовый чехол</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Отправить в Telegram</button>
+          <p class="form-status" id="bookingFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>canon<span class="accent-red">rent</span> · Ташкент</span>
+      <div class="footer-links">
+        <a href="https://t.me/canonrentuz" target="_blank" rel="noopener noreferrer">t.me/canonrentuz</a>
+        <a href="https://instagram.com/canonrent_uz" target="_blank" rel="noopener noreferrer">@canonrent_uz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
